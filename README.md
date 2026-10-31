@@ -65,17 +65,30 @@ Below is a list of application settings and their usage.
 | API Key | The Client ID obtained [here](#-obtaining-api-key-and-secret). |
 | API Secret | The Client Secret obtained [here](#-obtaining-api-key-and-secret). |
 | Auto Connect | Whether to automatically join the last selected meeting when the application is opened. |
-| Show Zoom | Whether the application show its own Zoom window. Useful for troubleshooting/debugging. |
+| Show Zoom | Whether the application should show its own Zoom window. Useful for troubleshooting/debugging. |
+| Show Connected Taskbar Overlay | Whether the application should show a red indicator over the taskbar icon when connected to a meeting. |
+| Show Hand Raised Taskbar Overlay | Whether the application should show a green indicator over the taskbar icon when a hand is raised. |
 | Light/Dark | Light ☀️ or dark 🌙 theme. |
 | Web Hand Enabled? | Whether the hand should be accessible in a browser. |
+| Show Hand? | Whether the hand should show on the web page. |
+| Show Grid? | Whether the participant name grid should show on the web page. |
 | Web Hand Port | The port on which the web hand should run. This port should not be in use by any other program. |
 | Web Hand URL | The URL from which the web hand can be accessed from your local network. |
 | Web Hand Background URL | The URL of the content that should show in the background of the web hand. If the URL is hosted on the same IP as Zoom Hand Raised then the IP can be excluded. Example: `:8098/index` |
 | Hand Monitor Enabled? | Whether the hand should show on a monitor or not. |
 | Hand Monitor | Which monitor the hand should show on. |
 | Hand Position | Drag the hand around the preview of your Hand Monitor and release in the position you'd like the hand to appear. This also controls the web hand's position. |
+| Display Hand Raised Count | Whether the total number of hands raised should show on the hand. |
 | Hand Size | How large the hand should be reflected as a percentage of the screen width or height (whichever is less). This also controls the web hand's size. |
 | Hand Colour | What colour the hand should be. Either search for a colour by name or use the colour picker underneath. This also controls the web hand's colour. |
+| Enable Hand Grid | Whether the participant name grid should show on a monitor or not. |
+| Hand Grid Monitor | Which monitor the grid should show on. |
+| Hand Grid Position | Drag the grid around the preview of your monitor and release in the position you'd like the grid to appear. Use the red handle in the bottom right corner of the grid to resize it. This also controls the web grid's position. |
+| Hand Grid vertical alignment | Should the list of participants be top, middle, or bottom aligned within the grid. |
+| Hand Grid horizontal alignment | Should the list of participants be left, or right aligned within the grid. |
+| Hand Grid Font Size | The size of the text and hand icon within the grid. |
+| Hand Grid Background Colour | The colour to use as the background of the grid. Use Transparent for no background. |
+| Hand Grid Text Colour | The colour to use for font text within the grid. |
 
 > [!WARNING]
 > Saved settings are associated with the programs installation folder.<br>
