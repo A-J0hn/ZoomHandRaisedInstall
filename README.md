@@ -39,7 +39,7 @@ These can be obtained by following the below steps:
 > You must sign in with the same account which hosts the meeting you'd like to connect to.<br>
 > Additional steps are required to join meetings outside your account.
 
-2. Once logged in, select `Develop`, then `Build App`.
+2. Once logged in, select `Developers` (bottom of sidebar), then `Build App`.
 3. Select `General App`.
 4. Under `Features` select `Embed`.
 5. Enable `Meeting SDK`.
